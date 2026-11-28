@@ -1,0 +1,5 @@
+# CODEOWNERS — Exclusive ownership declaration
+# All paths in this repository belong exclusively to Valeria Saa (valeriasaa-lgtm).
+# No other individual or organization holds authorship, ownership, or modification rights.
+
+* @valeriasaa-lgtm
