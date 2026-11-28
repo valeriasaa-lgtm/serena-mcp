@@ -1,16 +1,8 @@
-# Contributing to Serena MCP ◆
+# Serena MCP
 
-Thank you for contributing!
+Serena MCP no es código abierto.
+La gate es mía y única en aceptar los MCP.
 
-## Ground rules
-- Keep it clean: no secrets, no personal data in code.
-- Multi-voice (MVP): contribute voices via modular agents.
-- Tests/docs: add an example when you add a model/prompt.
+No se aceptan cambios, forks ni MCP sin la autorización de Valeria Saa.
 
-## Workflow
-1. Fork & create a branch
-2. Add your change
-3. Add an example under `examples/`
-4. Open a PR
-
-© 2026 Serena MCP contributors. All rights reserved.
+© 2026 Valeria Saa. Todos los derechos reservados.

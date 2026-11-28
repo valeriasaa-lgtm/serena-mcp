@@ -1,15 +1,17 @@
 NOTICE
 
-serena-mcp-infinity
+serena-mcp
 Copyright (c) 2026 Valeria Saa. All rights reserved.
+
+Serena MCP no es código abierto.
+La gate es mía y única en aceptar los MCP.
 
 This work includes the SERENA / CEUNIA conceptual and creative framework,
 the Multivoz interaction model, and the Jim / Serena / Mr. Russo
 hidden-agent architecture, all authored by Valeria Saa.
 
 Any use, reproduction, modification, distribution, or derivative work not
-expressly authorized by Valeria Saa is reserved. For permitted uses under
-the MIT License, see the LICENSE file.
+expressly authorized by Valeria Saa is reserved.
 
 The author explicitly claims:
   - Individual authorship of each original element contained herein.
@@ -17,4 +19,4 @@ The author explicitly claims:
     investigation, or report.
   - Reservation of all rights not expressly granted.
 
-For authorship inquiries or licensing requests, contact the author.
+For authorship inquiries, contact the author.
