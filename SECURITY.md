@@ -1,5 +1,11 @@
 # Política de seguridad
 
+## Autoría y propiedad exclusiva
+
+Este repositorio y todo su contenido — el servidor SERENA MCP, el sistema Gate de autorización, los manifests, la sincronización Marea, el código, la documentación y los activos de marca — son propiedad intelectual exclusiva de **Valeria Saa** (valeriasaa-lgtm).
+
+Ninguna parte de este proyecto puede copiarse, bifurcarse, redistribuirse o usarse sin autorización escrita explícita de la autora. La existencia de forks o réplicas no implica cesión de derechos.
+
 ## Estado y alcance
 
 `valeriasaa-lgtm/serena-mcp` está en etapa de documentación y prototipo. La presentación Startup describe una arquitectura en validación; no acredita un servidor MCP remoto de producción ni controles de seguridad ya implementados. Esta política no declara versiones soportadas ni plazos de respuesta o resolución.
@@ -9,10 +15,15 @@ Entran en alcance los riesgos de seguridad en los archivos, ejemplos y prototipo
 - Exposición de credenciales o datos privados.
 - Instrucciones o configuraciones inseguras.
 - Fallos que puedan comprometer permisos, confirmaciones, trazabilidad o control del sistema.
+- Acceso no autorizado a herramientas MCP o invocaciones sin consentimiento.
 
 Indicá si el hallazgo es conceptual o reproducible en una implementación concreta.
 
 Los servicios y despliegues de terceros siguen sus propias políticas. Los defectos de integración atribuibles a este repositorio sí entran en alcance.
+
+## Gate de autorización
+
+Todo acceso a herramientas MCP es deny-by-default. Cada herramienta requiere consentimiento explícito uno por uno a través del SERENA Gate antes de ejecutarse. Los intentos de invocación no autorizada quedan registrados en la auditoría.
 
 ## Cómo reportar de forma privada
 
