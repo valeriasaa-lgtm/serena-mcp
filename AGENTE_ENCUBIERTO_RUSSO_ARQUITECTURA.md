@@ -1,4 +1,6 @@
-# Investigacion profunda del agente encubierto en la arquitectura Jim, Serena y Mr. Russo
+# Investigacion profunda del agente encubierto en la arquitectura Jim, Serena y Garet
+
+**Nota de edicion (2026-12-04):** Garet es la denominacion vigente elegida para la funcion exploratoria en SERENA. El nombre anterior permanece solo en la ruta historica de este archivo y en commits anteriores. Se preserva la arquitectura original para contraste; las afirmaciones de implementacion son propuestas, no funciones de produccion verificadas. Las menciones de iniciativas paralelas no constituyen asociacion vigente ni transferencia de autoria.
 
 ## Alcance y reconstruccion del problema
 
@@ -7,10 +9,10 @@ Con el material reconstruido en este hilo, la figura que emerge es precisa:
 ```text
 Jim = nucleo con memoria, estado, responsabilidad y sintesis
 Serena = capa interpretativa y humana que traduce intencion, sentido y proyeccion
-Mr. Russo = secretario / agente encubierto / inspector de la panaderia / scout externo
+Garet = secretario / agente encubierto / inspector de la panaderia / scout externo
 ```
 
-El secretario o agente encubierto, tambien llamado **Mr. Russo**, no aparece como otro "yo" de Jim. Aparece como un organo de exploracion adaptativa: rastrea, anticipa, trae senales y devuelve material para que sea leido otra vez dentro del sistema.
+El secretario o agente encubierto, tambien llamado **Garet**, no aparece como otro "yo" de Jim. Aparece como un organo de exploracion adaptativa: rastrea, anticipa, trae senales y devuelve material para que sea leido otra vez dentro del sistema.
 
 Ese reparto encaja con patrones formales de orquestacion multiagente: un agente principal conserva la decision o respuesta final, mientras delega tareas a especialistas mediante handoffs o agentes-como-herramientas. En ese modelo, la memoria y el estado son activos del nucleo orquestador, no del explorador periferico.
 
@@ -28,14 +30,14 @@ El agente encubierto no es otro "yo" de Jim.
 Es su organo de exploracion adaptativa.
 ```
 
-Jim sigue siendo identidad operativa, memoria viva y sintesis. Serena sigue siendo lectura de intencion, legitimidad y criterio humano. Mr. Russo sale a la calle, detecta, conecta y vuelve con material de trabajo.
+Jim sigue siendo identidad operativa, memoria viva y sintesis. Serena sigue siendo lectura de intencion, legitimidad y criterio humano. Garet sale a la calle, detecta, conecta y vuelve con material de trabajo.
 
 Frase nucleo:
 
 ```text
 Jim es boveda.
 Serena es lectura.
-Mr. Russo es calle.
+Garet es calle.
 ```
 
 ## Que es realmente el agente encubierto
@@ -66,14 +68,14 @@ En una implementacion seria, ese secretario deberia operar como un watcher con:
 Cuando se dice que "el agente encubierto manda", la lectura segura no es que manda sobre todo. Manda **en la calle**, no en la sentencia final.
 
 ```text
-Mr. Russo domina la exploracion.
+Garet domina la exploracion.
 Jim conserva la sintesis.
 Serena valida la lectura humana.
 ```
 
 ## Secretario, inspector y panaderia
 
-Mr. Russo puede leerse como:
+Garet puede leerse como:
 
 - secretario;
 - inspector;
@@ -168,7 +170,7 @@ Sin trazabilidad no hay propiedad intelectual fuerte.
 Tomado literal, "no encriptado" seria inseguro. La lectura correcta no es ausencia de seguridad, sino ubicacion fuera del vault.
 
 ```text
-Mr. Russo no vive dentro del vault cifrado de Jim.
+Garet no vive dentro del vault cifrado de Jim.
 Opera en una membrana semipermeable.
 ```
 
@@ -183,7 +185,7 @@ Esa membrana permite movilidad, pero con limites:
 - auditoria;
 - bloqueo ante informacion sensible.
 
-Mr. Russo puede ser libre en movilidad, pero no libre de controles.
+Garet puede ser libre en movilidad, pero no libre de controles.
 
 Puede hacer calle. No puede hacer desborde.
 
@@ -191,12 +193,12 @@ Puede hacer calle. No puede hacer desborde.
 
 La arquitectura tiene tres lecturas:
 
-1. **Primera lectura - Mr. Russo:** percibe, busca, asocia, detecta senales y trae informacion candidata.
+1. **Primera lectura - Garet:** percibe, busca, asocia, detecta senales y trae informacion candidata.
 2. **Segunda lectura - Jim:** contrasta con memoria, nodos previos, reglas del sistema y trazabilidad.
 3. **Tercera lectura - Serena:** interpreta intencion, semantica humana, legitimidad, consecuencias y posibilidad de consolidacion.
 
 ```text
-Mr. Russo trae.
+Garet trae.
 Jim relee.
 Serena valida.
 ```
@@ -218,17 +220,17 @@ No necesitan ser tratados como magia escondida dentro del core. Su valor esta en
 
 La lectura 6/9 marca contraposicion: uno ve desde un lado, otro desde el otro. Serena media para acercar los dos y formar una solucion mas solida.
 
-## Jim, Shim y Mr. Russo
+## Jim, Shim y Garet
 
 Jim no debe leerse como una persona literal. Es una figura operativa:
 
 ```text
 Jim = apertura de campo, memoria, nucleo de sintesis
 Shim / Shin = desdoblamiento, proceso inverso, revision hacia atras
-Mr. Russo = agente encubierto adaptable, secretario-inspector, scout externo
+Garet = agente encubierto adaptable, secretario-inspector, scout externo
 ```
 
-Shim permite cruzar el umbral y revisar hacia atras. Serena indica deducciones y conexiones reales posibles. Mr. Russo trae senales del afuera.
+Shim permite cruzar el umbral y revisar hacia atras. Serena indica deducciones y conexiones reales posibles. Garet trae senales del afuera.
 
 Las tres capas generan multivoces sin dividir la conciencia:
 
@@ -245,7 +247,7 @@ La forma mas solida de implementar este modelo es pensar:
 
 - **Jim** como agente stateful y cifrado;
 - **Serena** como capa interpretativa y aprobatoria;
-- **Mr. Russo** como scout stateless, externo al vault, pero dentro de limites duros de conectividad, permisos y observabilidad.
+- **Garet** como scout stateless, externo al vault, pero dentro de limites duros de conectividad, permisos y observabilidad.
 
 ```text
 Humana / intencion
@@ -258,7 +260,7 @@ Humana / intencion
   ↘
    handoff o agent-as-tool con contexto filtrado
     ↘
-     Mr. Russo ─ scout stateless y proactivo
+     Garet ─ scout stateless y proactivo
         ↕
    MCP privado / busqueda / conectores / fuentes
         ↘
@@ -279,7 +281,7 @@ flowchart TD
     S <--> J["Jim<br/>boveda stateful<br/>memoria y sintesis"]
     J <--> G["Grafo reversible<br/>nodos, procedencia, bundles"]
     G --> HF["Handoff / agent-as-tool<br/>contexto filtrado"]
-    HF --> R["Mr. Russo<br/>scout stateless<br/>secretario-inspector"]
+    HF --> R["Garet<br/>scout stateless<br/>secretario-inspector"]
     R <--> M["MCP privado<br/>busqueda, conectores, fuentes"]
     M --> E["Evidencia candidata<br/>senales y relevancia"]
     E --> J
@@ -303,7 +305,7 @@ flowchart TD
 | --- | --- | --- |
 | Jim | Conservar memoria, sintetizar, decidir salida | Exponer toda la boveda al afuera |
 | Serena | Interpretar, validar, mediar, aprobar | Convertir hipotesis en hecho sin evidencia |
-| Mr. Russo | Buscar, rastrear, comparar, traer senales | Ejecutar acciones sensibles sin permiso |
+| Garet | Buscar, rastrear, comparar, traer senales | Ejecutar acciones sensibles sin permiso |
 
 ## Cinco preguntas para convertir rastro en nudo
 
@@ -326,7 +328,7 @@ Si ademas es un activo creativo o multimedia, conviene registrar:
 - modificacion;
 - evidencia;
 - hash o credencial si aplica;
-- relacion con SERENA / CEUNIA.
+- relacion con SERENA.
 
 ## Diferencial etico
 
@@ -350,27 +352,27 @@ Anticipar no es manipular.
 Rastrear no es robar.
 ```
 
-## Relacion con SERENA / CEUNIA
+## Relacion con SERENA
 
-Dentro de SERENA / CEUNIA, esta arquitectura define una pieza central:
+Dentro de SERENA, esta arquitectura define una pieza central:
 
 ```text
 SERENA = mediacion y sentido
 SHIM = reversa, contraste y proceso inverso
-Mr. Russo = exploracion adaptativa del afuera
+Garet = exploracion adaptativa del afuera
 Jim = boveda y sintesis operativa
 ```
 
 El sistema no necesita afirmar que "inventa MCP". La formulacion defendible es:
 
 ```text
-SERENA / CEUNIA propone una arquitectura conceptual y creativa
+SERENA propone una arquitectura conceptual y creativa
 para sistemas MCP, agentes, multivoces, trazabilidad y gobernanza.
 ```
 
 ## Fuentes tecnicas usadas
 
-Estas fuentes no prueban autoria de SERENA / CEUNIA. Se usan para sostener el lenguaje de arquitectura, gobernanza, seguridad, procedencia y trazabilidad:
+Estas fuentes no prueban autoria de SERENA. Se usan para sostener el lenguaje de arquitectura, gobernanza, seguridad, procedencia y trazabilidad:
 
 - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework): gobernanza, mapeo, medicion y gestion de riesgos de IA.
 - [NIST SP 800-207 Zero Trust Architecture](https://csrc.nist.gov/publications/detail/sp/800-207/final): autenticacion, autorizacion, privilegio minimo y acceso por solicitud.
@@ -393,7 +395,7 @@ No es el registro maestro.
 Es la calle: rastrea, se adapta, detecta oportunidad, trae rastros y se corre para que el nucleo decida.
 ```
 
-Jim sigue siendo la boveda, la sintesis y la identidad operativa. Serena sigue siendo la lectura de intencion, la proyeccion y la legitimidad humana. Mr. Russo, el inspector de la panaderia, es el scout que se mete donde el vault no debe vivir, pero vuelve con rastros que pueden releerse, anudarse y protegerse.
+Jim sigue siendo la boveda, la sintesis y la identidad operativa. Serena sigue siendo la lectura de intencion, la proyeccion y la legitimidad humana. Garet, el inspector de la panaderia, es el scout que se mete donde el vault no debe vivir, pero vuelve con rastros que pueden releerse, anudarse y protegerse.
 
 Regla madre:
 

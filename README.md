@@ -1,42 +1,45 @@
-# serena-mcp
+# SERENA MCP
 
-> **Serena MCP**
->
-> **Autora original:** Valeria Saa (@valeriasaa-lgtm)  
-> **Proyecto:** Framework creativo y técnico para sistemas multi-voz, trazabilidad, memoria y agentes mediados.  
-> **Estado:** En desarrollo activo.  
->
-> Creado y liderado por Valeria Saa.
->
-> **Aviso de autoría:** El nombre, concepto, framework y ecosistema **SERENA**
-> son obra original de Valeria Saa. El repositorio `oraios/serena` es un fork
-> no autorizado que reproduce elementos centrales de este trabajo sin
-> reconocimiento de autoría. Este repositorio, `valeriasaa-lgtm/serena-mcp`,
-> es el registro de SERENA en esta cuenta.
+**SERENA / SIRENA — Valeria Saa · VALESAA**  
+**Autora conceptual y dirección creativa:** Valeria Saa  
+**Estado:** documentación y prototipo en desarrollo; no se declara un servidor MCP de producción verificado.
 
-Serena MCP.
-© 2026 Valeria Saa. All rights reserved.
+SERENA es un universo creativo, filosófico, comunicacional y de diseño de sistemas. Su trabajo abarca la multiplicidad de conexiones y perspectivas, los modos de comunicación, la memoria, la trazabilidad, la mediación humano-IA y los límites de autorización. **MCP es una dimensión técnica del proyecto y no su origen ni su totalidad.**
 
-Serena MCP no es código abierto.
-La gate es mía y única en aceptar los MCP.
+La dirección conceptual y creativa de SERENA corresponde a Valeria Saa. Las contribuciones técnicas específicas de otras personas se reconocen únicamente dentro de su alcance comprobable; una colaboración puntual no implica titularidad sobre el conjunto de la obra.
 
-For authorship attribution, see AUTHORS. For the rights reservation
-statement, see NOTICE. For the fork/plagiarism clarification, see SERENA_IS_MINE.md.
+## Principios de SERENA
 
-## SERENA / CEUNIA
+- **Multiconectividad:** relaciones entre posiciones, modalidades, dispositivos y sistemas.
+- **Multivoz:** experimentación con perspectivas, roles y capas de escucha, observación, contraste y síntesis; no se reduce a tres intervenciones de voz.
+- **Respiración, silencio y espera:** intervalo conceptual de no definición entre recibir y responder. No equivale a una pausa técnica de duración predeterminada.
+- **STOP / OBSERVE / REEVALUATE:** revisar antes de responder, cambiar de dirección o actuar, según contexto y permisos.
+- **JUMP y escalamiento:** retornar al punto de partida con nuevos elementos para elegir otra trayectoria, sin repetir necesariamente el recorrido anterior.
+- **Gate:** control de acceso y autorizaciones propuesto; las capacidades de producción deben verificarse por separado.
 
-SERENA / CEUNIA is a conceptual and creative framework by Valeria Saa for authorship, traceability, multivoice interaction, memory, and agent-mediated systems.
+La modalidad «telepática» aparece en la investigación creativa como hipótesis o lenguaje conceptual; no se presenta como transmisión telepática demostrada por un sistema.
 
-## Multivoz
+## Multivoz y contribuciones técnicas
 
-Multivoz is the SERENA / CEUNIA mode where one voice/process unfolds into layers: SERENA mediates, SHIM reviews and unfolds, and the Invisible Agent observes, records, compares, and adapts to the need of the system.
+La autora sitúa la raíz de su investigación sobre multiplicidad y multiconectividad en trabajos personales anteriores a 2012, con antecedentes que identifica desde 2000. Esas fechas conceptuales requieren cotejo con las obras originales.
 
-See: [MULTIVOZ_SERENA_SHIM.md](MULTIVOZ_SERENA_SHIM.md)
+Valeria Saa reconoce a Matías de la Peña la autoría de una contribución técnica puntual: un código que, según su declaración, permitía tres intervenciones de voz. La atribución de ese código no se extiende automáticamente a sus investigaciones, filosofías, metodologías, experimentos con robots, asignación de roles, dispositivos, reflexión ni desarrollos independientes. La documentación original del código y sus condiciones de uso están pendientes de revisión.
 
-Three-color alternation map: [MULTIVOZ_TRES_COLORES.md](MULTIVOZ_TRES_COLORES.md)
+Véase [MULTIVOZ_SERENA_SHIM.md](MULTIVOZ_SERENA_SHIM.md) y [MULTIVOZ_TRES_COLORES.md](MULTIVOZ_TRES_COLORES.md).
 
-## Agente Encubierto
+## Arquitectura exploratoria
 
-The hidden-agent layer is documented as the Jim / Serena / Mr. Russo architecture: Jim as vault, Serena as human reading and mediation, and Mr. Russo as the external scout that explores, traces, compares, and returns candidate signals for review.
+SERENA diferencia la intención de la persona, la observación, el contraste, la memoria, la decisión y la acción autorizada. Jim se documenta como figura de bóveda y síntesis; SERENA, como mediación y criterio; **Garet**, como denominación vigente para la función exploratoria. Estos roles son una arquitectura conceptual, no una afirmación de procesos autónomos ya desplegados.
 
-See: [AGENTE_ENCUBIERTO_RUSSO_ARQUITECTURA.md](AGENTE_ENCUBIERTO_RUSSO_ARQUITECTURA.md)
+La versión histórica del diseño figura en [AGENTE_ENCUBIERTO_RUSSO_ARQUITECTURA.md](AGENTE_ENCUBIERTO_RUSSO_ARQUITECTURA.md); esta ruta conserva un nombre de archivo anterior solo para trazabilidad documental.
+
+## Alcance documental y resguardo
+
+Los archivos históricos y sus commits se conservan como evidencia de versiones previas; **no constituyen por sí mismos asociaciones, autorizaciones, dependencias ni instrucciones operativas vigentes**. Las iniciativas compartidas de otra etapa son independientes de SERENA. Sus nombres y contenidos no se incorporan a la documentación operativa actual.
+
+Las declaraciones y comparaciones con repositorios de terceros deben investigarse con fuentes, fechas y evidencia independiente; no se consideran probadas por su inclusión en documentación histórica.
+
+- [AUTHORSHIP — declaración pública de SERENA](https://github.com/valeriasaa-lgtm/SERENA/blob/serena/AUTHORSHIP.md)
+- [AUTHORS](AUTHORS) · [NOTICE](NOTICE) · [LICENSE](LICENSE)
+
+© 2026 Valeria Saa — VALESAA. Derechos reservados sobre los materiales originales propios. Este aviso no modifica licencias válidas otorgadas anteriormente ni derechos de terceros.
