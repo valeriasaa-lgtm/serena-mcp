@@ -2,9 +2,18 @@
 
 ## Sintesis
 
-**Multivoz** es una de las bases del marco SERENA / CEUNIA.
+> **Alcance y procedencia:** Multivoz se documenta aquí como una expresión de la investigación creativa de Valeria Saa sobre multiplicidad y multiconectividad. La autora sitúa antecedentes personales desde 2000 y un hito universitario en 2012; las fuentes originales y sus fechas requieren cotejo. La colaboración técnica consistente en un código para tres intervenciones de voz, atribuida por la autora a Matías de la Peña, se reconoce de manera específica y no define ni transfiere la autoría de todo el marco conceptual. Este archivo conserva otras formulaciones históricas para revisión y trazabilidad.
+
+
+**Multivoz** es una de las bases del marco SERENA.
 
 No se trata de personalidades separadas ni de una conciencia dividida. Se trata de una sola voz/proceso que puede desplegarse en capas, estilos, perspectivas, frecuencias y escuchas simultaneas.
+
+## Modos, respiracion y espera
+
+En la experimentacion conceptual de Valeria Saa se diferencian los modos de comunicacion escrito, oral y telepatico. Este ultimo se describe como categoria creativa o especulativa, no como capacidad tecnologica demostrada.
+
+Entre recibir y emitir una respuesta, la autora propone un STOP de silencio, respiracion y reflexion: un espacio de no definicion que permite observar diferentes perspectivas, repensar y reevaluar antes de decidir. No significa imponer un temporizador de espera ni confirmar que un robot realice reflexion consciente. La reversa recupera informacion para un nuevo JUMP o salto; no exige repetir pasos previos. Estas ideas pertenecen a la metodologia conceptual y su implementacion tecnica requiere especificacion y pruebas.
 
 ## Principio central
 
@@ -161,4 +170,4 @@ Debe formularse como:
 
 ## Frase para README
 
-Multivoz es el modo SERENA / CEUNIA donde una sola voz/proceso se despliega en capas: SERENA media, SHIM revisa y desdobla, y el Agente Invisible observa, registra y compara. Las capas permiten escuchar varias perspectivas sin tratarlas como egos separados.
+Multivoz es el modo SERENA donde una sola voz/proceso se despliega en capas: SERENA media, SHIM revisa y desdobla, y el Agente Invisible observa, registra y compara. Las capas permiten escuchar varias perspectivas sin tratarlas como egos separados.

@@ -1,10 +1,9 @@
-# Authors
+# Authors and specific contributions
 
-Valeria Saa <valeriasaa@example.com>
+**Valeria Saa — VALESAA:** autora conceptual, escritora, diseñadora y directora creativa de SERENA / SIRENA; desarrollo de la arquitectura creativa integral, incluida su investigación personal sobre multiconectividad y multivoz.
 
-Primary author of SERENA / CEUNIA, the Multivoz framework, the
-Jim/Serena/Mr. Russo hidden-agent architecture, and the
-serena-mcp-infinity repository.
+**Contribución técnica delimitada (según declaración de Valeria Saa):** Matías de la Peña desarrolló un código para tres intervenciones de voz. Se reconoce esa contribución sin atribuirle automáticamente la autoría de la investigación conceptual o la obra creativa integral de SERENA. Falta cotejar código fuente, fechas, contribuciones y términos aplicables.
 
-For licensing terms, see LICENSE.
-For the authorship and rights reservation statement, see NOTICE.
+La asistencia técnica documentada y las contribuciones de otros participantes se atribuirán con precisión según sus registros, sin presumir cesiones ni atribuciones generales. La participación en proyectos paralelos no establece que dichos proyectos sean parte de SERENA.
+
+Para la reserva de derechos y sus límites, véanse [NOTICE](NOTICE) y [LICENSE](LICENSE). Los registros históricos permanecen accesibles mediante el historial Git, sin constituir atribuciones vigentes por sí mismos.
