@@ -3,13 +3,17 @@
 ## Plataforma de Congruencia · HARNESS FULL
 
 **Presentación institucional para OpenAI for Startups / Frontier**  
-**Autora conceptual y directora:** Valeria Saá · VALESAA  
+**Autora conceptual y directora:** Valeria Saa · VALESAA  
 **Fecha de consolidación:** 16 de septiembre de 2026  
 **Estado:** arquitectura independiente en desarrollo y etapa de validación.
 
 > **SERENA = puerta + mapa + criterio + memoria del recorrido.**
 
 > **CONTROL DEL SISTEMA · NO CONTROL DE LA PERSONA.**
+
+## Identidad integral
+
+SERENA / SIRENA es la obra matriz independiente de Valeria Saa — autora conceptual, escritora, diseñadora, desarrolladora y Creative System Architect. SERENA es la voz comunicacional de La Ola Magazine. MCP es una dimensión técnica, no la totalidad de la obra.
 
 ## Resumen ejecutivo
 
@@ -79,7 +83,7 @@ Esta presentación no implica afiliación, aprobación, patrocinio, codesarrollo
 
 ## Autoría y alcance
 
-La selección, articulación, expresión, narrativa, arquitectura específica, UX, personajes, textos y diagramas propios se documentan bajo la autoría y dirección de **Valeria Saá / VALESAA**.
+La selección, articulación, expresión, narrativa, arquitectura específica, UX, personajes, textos y diagramas propios se documentan bajo la autoría y dirección de **Valeria Saa / VALESAA**.
 
 MCP, OpenAI, GitHub, APIs, modelos, estándares y tecnologías externas pertenecen a sus respectivos titulares. Su mención describe interoperabilidad o infraestructura posible y no transfiere autoría en ninguna dirección.
 
@@ -87,4 +91,4 @@ No existe autorización general, licencia abierta ni gratuidad por defecto. Cual
 
 ---
 
-© 2026 Valeria Saá / VALESAA. Todos los derechos reservados.
+© 2026 Valeria Saa / VALESAA. Todos los derechos reservados.
